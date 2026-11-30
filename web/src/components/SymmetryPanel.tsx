@@ -2,7 +2,7 @@ import { useAppStore } from '../store';
 
 export default function SymmetryPanel() {
   const { symmetryMode, setSymmetryMode, openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Symmetry'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Symmetry'] || { x: 100, y: 100 };
   
   if (!openPanels['symmetry']) return null;
 

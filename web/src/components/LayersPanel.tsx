@@ -2,7 +2,7 @@ import { useAppStore, type Layer } from '../store';
 
 export default function LayersPanel() {
   const { layers, activeLayerId, setActiveLayer, addLayer, removeLayer, toggleLayerVisibility, setLayerOpacity, reorderLayers, openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Layers'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Layers'] || { x: 100, y: 100 };
   
   if (!openPanels['layers']) return null;
 

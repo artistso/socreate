@@ -2,7 +2,7 @@ import { useAppStore, type Project } from '../store';
 
 export default function GalleryPanel() {
   const { projects, activeProjectId, loadProject, newProject, openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Gallery'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Gallery'] || { x: 100, y: 100 };
   
   if (!openPanels['gallery']) return null;
 

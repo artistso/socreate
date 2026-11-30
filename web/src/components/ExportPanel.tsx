@@ -2,7 +2,7 @@ import { useAppStore } from '../store';
 
 export default function ExportPanel() {
   const { openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Export'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Export'] || { x: 100, y: 100 };
   
   if (!openPanels['export']) return null;
 

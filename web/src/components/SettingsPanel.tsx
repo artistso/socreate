@@ -2,7 +2,7 @@ import { useAppStore } from '../store';
 
 export default function SettingsPanel() {
   const { settings, updateSettings, openPanels, closePanel, saveCurrentProject, newProject } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Settings'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Settings'] || { x: 100, y: 100 };
   
   if (!openPanels['settings']) return null;
 

@@ -19,7 +19,7 @@ const BRUSH_TYPES = [
 
 export default function BrushPanel() {
   const { brushSize, brushOpacity, brushColor, brushType, setBrushSize, setBrushOpacity, setBrushColor, setBrushType, openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Brush'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Brush'] || { x: 100, y: 100 };
   const [expanded, setExpanded] = useState(false);
   
   if (!openPanels['brush']) return null;

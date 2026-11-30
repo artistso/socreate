@@ -2,7 +2,7 @@ import { useAppStore } from '../store';
 
 export default function OnionSkinPanel() {
   const { onionSkin, setOnionSkin, openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Onion Skin'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Onion Skin'] || { x: 100, y: 100 };
   
   if (!openPanels['onion']) return null;
 

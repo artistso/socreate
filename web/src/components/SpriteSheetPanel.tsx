@@ -2,7 +2,7 @@ import { useAppStore } from '../store';
 
 export default function SpriteSheetPanel() {
   const { openPanels, closePanel } = useAppStore();
-  const pos = useAppStore(state => state.floatingPositions['Sprite Sheet'] || { x: 100, y: 100 });
+  const pos = useAppStore(state => state.floatingPositions)['Sprite Sheet'] || { x: 100, y: 100 };
   
   if (!openPanels['spritesheet']) return null;
 
